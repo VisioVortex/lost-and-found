@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post Details - Lost & Found</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Lost & Found</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="create-post.html">Post Item</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- POST DETAILS -->
+  <div class="container">
+    <div class="post-detail-box">
+      <h2 id="postTitle">Lost Wallet</h2>
+      <p><strong>Category:</strong> Lost</p>
+      <p><strong>Location:</strong> Library</p>
+      <p><strong>Priority:</strong> High</p>
+      <img src="images/sample.jpg" alt="Post Image" id="postImage" />
+      <p id="postDescription">Black leather wallet with ID and some cash. Please contact if found.</p>
+
+      <button id="markClaimedBtn">Mark as Claimed</button>
+    </div>
+
+    <!-- COMMENTS SECTION -->
+    <div class="comments-box">
+      <h3>Comments</h3>
+      <form id="commentForm">
+        <input type="text" id="commentInput" placeholder="Write a comment..." required />
+        <button type="submit">Post Comment</button>
+      </form>
+
+      <div id="commentsList">
+        <!-- Example static comment -->
+        <div class="comment">
+          <strong>John:</strong> I think I found this near cafeteria.
+        </div>
+        <div class="comment">
+          <strong>Sarah:</strong> Is this still available?
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

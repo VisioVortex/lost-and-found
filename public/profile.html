@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Profile - Lost & Found</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Lost & Found</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="create-post.html">Post Item</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- PROFILE -->
+  <div class="container">
+
+    <div class="profile-box">
+      <h2>User Profile</h2>
+      <p><strong>Name:</strong> Jane Doe</p>
+      <p><strong>Email:</strong> jane@example.com</p>
+      <p><strong>Total Posts:</strong> 3</p>
+    </div>
+
+    <!-- User's Posts -->
+    <h3 style="margin-top: 30px;">Your Posts</h3>
+    <div class="posts-grid" id="userPosts">
+
+      <div class="post-card">
+        <img src="images/sample.jpg" alt="Item" />
+        <h3>Lost Wallet</h3>
+        <p>Found near campus library.</p>
+        <a href="post.html">View Details</a>
+      </div>
+
+      <div class="post-card">
+        <img src="images/sample.jpg" alt="Item" />
+        <h3>Found Phone</h3>
+        <p>Black Samsung phone near cafeteria.</p>
+        <a href="post.html">View Details</a>
+      </div>
+
+      <div class="post-card">
+        <img src="images/sample.jpg" alt="Item" />
+        <h3>Lost Bag</h3>
+        <p>Blue backpack left in classroom.</p>
+        <a href="post.html">View Details</a>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

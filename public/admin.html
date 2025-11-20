@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard - Lost & Found</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Lost & Found - Admin</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="admin.html">Admin</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="login.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>Admin Dashboard</h2>
+    <p>Manage posts: hide spam, mark priority, or delete duplicates.</p>
+
+    <div class="posts-grid" id="adminPosts">
+
+      <div class="post-card">
+        <img src="images/sample.jpg" alt="Item" />
+        <h3>Lost Wallet</h3>
+        <p>Found near campus library.</p>
+        <div class="admin-actions">
+          <button class="hideBtn">Hide Post</button>
+          <button class="deleteBtn">Delete</button>
+          <button class="priorityBtn">Mark High Priority</button>
+        </div>
+      </div>
+
+      <div class="post-card">
+        <img src="images/sample.jpg" alt="Item" />
+        <h3>Found Phone</h3>
+        <p>Black Samsung phone near cafeteria.</p>
+        <div class="admin-actions">
+          <button class="hideBtn">Hide Post</button>
+          <button class="deleteBtn">Delete</button>
+          <button class="priorityBtn">Mark High Priority</button>
+        </div>
+      </div>
+
+      <div class="post-card">
+        <img src="images/sample.jpg" alt="Item" />
+        <h3>Lost Bag</h3>
+        <p>Blue backpack left in classroom.</p>
+        <div class="admin-actions">
+          <button class="hideBtn">Hide Post</button>
+          <button class="deleteBtn">Delete</button>
+          <button class="priorityBtn">Mark High Priority</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

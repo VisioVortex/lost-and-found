@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lost & Found – Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Lost & Found</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="create-post.html">Post Item</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <!-- Search Section -->
+    <div class="search-section">
+      <input type="text" id="searchInput" placeholder="Search lost or found items..." />
+
+      <select id="categoryFilter">
+        <option value="">All Categories</option>
+        <option value="lost">Lost</option>
+        <option value="found">Found</option>
+        <option value="electronics">Electronics</option>
+        <option value="wallet">Wallet</option>
+        <option value="id-card">ID Card</option>
+        <option value="clothing">Clothing</option>
+        <option value="document">Document</option>
+      </select>
+
+      <select id="dateFilter">
+        <option value="">Sort by Date</option>
+        <option value="newest">Newest First</option>
+        <option value="oldest">Oldest First</option>
+      </select>
+
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- Posts -->
+    <div class="posts-grid" id="postsGrid">
+
+      <div class="post-card">
+        <img src="images/sample.jpg" alt="Item" />
+        <h3>Lost Wallet</h3>
+        <p>Found near campus library.</p>
+        <a href="post.html">View Details</a>
+      </div>
+
+      <div class="post-card">
+        <img src="images/sample.jpg" alt="Item" />
+        <h3>Found Phone</h3>
+        <p>Black Samsung phone near cafeteria.</p>
+        <a href="post.html">View Details</a>
+      </div>
+
+      <div class="post-card">
+        <img src="images/sample.jpg" alt="Item" />
+        <h3>Lost Bag</h3>
+        <p>Blue backpack left in classroom.</p>
+        <a href="post.html">View Details</a>
+      </div>
+
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination">
+      <a href="#">Prev</a>
+      <a href="#" class="active">1</a>
+      <a href="#">2</a>
+      <a href="#">3</a>
+      <a href="#">Next</a>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

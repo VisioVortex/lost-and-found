@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Post - Lost & Found</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Lost & Found</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="create-post.html">Post Item</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CREATE POST FORM -->
+  <div class="container">
+    <div class="form-box">
+      <h2>Create New Post</h2>
+      <form id="postForm" enctype="multipart/form-data">
+        <input type="text" id="title" placeholder="Title" required />
+        <textarea id="description" placeholder="Description" rows="4" required></textarea>
+
+        <input type="text" id="location" placeholder="Location (e.g., Library, Parking)" required />
+
+
+        <select id="priority" required>
+          <option value="normal">Normal</option>
+          <option value="high">High Priority</option>
+        </select>
+        <select id="category" required>
+          <option value="">Select Category</option>
+          <option value="lost">Lost</option>
+          <option value="found">Found</option>
+        </select>
+        <select id="Item">
+          <option value="">Item Category</option>
+          <option value="electronics">Electronics</option>
+          <option value="wallet">Wallet</option>
+          <option value="id-card">ID Card</option>
+          <option value="clothing">Clothing</option>
+          <option value="document">Document</option>
+        </select>
+
+        <input type="file" id="image" accept="image/*" />
+
+        <button type="submit">Create Post</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
